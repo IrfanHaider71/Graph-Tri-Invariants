@@ -3,7 +3,7 @@
 Source code for **A Graph-Based Framework for Molecular Property Prediction from Topological Descriptors**, by  Irfan Haider et al.
 
 **Journal:** [Journal of Computer-Aided Molecular Design](https://link.springer.com/journal/10822)  
-**Status:** Manuscript under revision for resubmission.
+**Status:** Manuscript accepted; proof corrections submitted.
 
 The study compares graph energy E(G), the Schultz index Sc(G), and normalized-vertex-degree Shannon entropy ENT(G) for five physicochemical properties using linear, quadratic, and cubic regressions.
 
